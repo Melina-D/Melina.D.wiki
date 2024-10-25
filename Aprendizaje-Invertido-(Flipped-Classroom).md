@@ -3,4 +3,9 @@
 El estudiante tiene un rol importante, se compromete con el proceso educativo, puesto que, revisa los contenidos técnicos en su hogar y se prepara para posteriormente en la clase intercambiar conocimientos, compartiendo sus ideas con sus compañeros. Sin embargo, el docente debe realizar un seguimiento y complementar con actividades en el aula de clases, dando como resultado un aprendizaje significativo para los estudiantes. 
 > Hernández et al. (2023) manifiestan que el Aula invertida rompe los límites de la educación tradicional y las metodologías clásicas, en las que el profesor imparte conocimiento basado en la repetición y la memorización, sin descuidar los roles analíticos y críticos que los estudiantes deben desarrollar. (pág. 10)
 
-![image](https://github.com/user-attachments/assets/44e74988-bb59-4a84-880d-f34c5a16e76e)
+**Figura 1**
+_El elearning en el aula invertida _
+![image](https://github.com/user-attachments/assets/9a311deb-2ca0-4d3d-9962-23bc8eabb788)
+Nota. ¿Cómo implementar con éxito la modalidad del aula invertida. Tomado de Editorial Elearning (2023)
+
+
