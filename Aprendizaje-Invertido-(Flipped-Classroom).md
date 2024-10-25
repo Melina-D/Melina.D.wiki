@@ -13,6 +13,7 @@ Nota. ¿Cómo implementar con éxito la modalidad del aula invertida. Tomado de 
 
 
 Bibliografía
+
 Cedeño, M., & Vigueras, J. (2020). Aula invertida una estrategia motivadora de enseñanza para estudiantes de educación general básica. Dialnet, 20.
 Editorial Elearning. (9 de Marzo de 2023). El elearning en el aula invertida [Imágen]. Obtenido de Editorial Elearning: https://editorialelearning.com/blog/aula-invertida/
 Henández, C., Mayora, L., Carranza, D., & Tello, L. (2023). Aula invertida y educación superior. ResearchGate, 7(2), 13. doi:https://doi.org/10.33262/exploradordigital.v7i2.2570
