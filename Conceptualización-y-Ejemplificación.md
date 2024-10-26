@@ -8,4 +8,16 @@
 
   Ejemplificar es demostrar, comprobar, ilustrar o autorizar algo, facilitando la comprensión, además aumenta la retención mejorando la memoria. Mediante la ejemplificación se pueden comunicar ideas y conceptos de manera clara y concisa. De esta manera Sarasola  (2024) señala que “Ejemplificación es la utilización de ejemplos o expresión de casos particulares para argumentar o explicar un tema o asunto concreto. La ejemplificación se utiliza para que el lector pueda comprender mejor una idea.  
 
+
+**Bibliografía**
+
+Peñalva, M., Cecho, A., & Tosti, S. (2021). Coneptualizaciones en estudiantes universitarios. Scielo, 12.
+
+Perrone, G., & Propper, F. (2007). Diccionario de Educación. Buenos Aires: Alfagrama.
+
+Real Academia Española. (2001). Real Academia Española. Obtenido de Conceptualizar: https://dle.rae.es/conceptualizar
+
+Sarasola, J. (2024). ikusmira. Obtenido de Ejemplificación: https://ikusmira.org/p/ejemplificacion
+
+
   
